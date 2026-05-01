@@ -2,7 +2,7 @@ const propuesta = "Mejorar la comunicación del barrio"
 let tieneLenguajeClaro = true
 let pideDatosNecesarios = true
 
-console.log("Revisión de propuesta comunitaria")
+console.log("Revisión de propuesta regional")
 console.log("Propuesta:", propuesta)
 
 if (tieneLenguajeClaro === true && pideDatosNecesarios === true) {
